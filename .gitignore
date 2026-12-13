@@ -32,4 +32,8 @@ out/
 *.jks
 *.keystore
 key.properties
+keystore.properties
 *_dump.json
+
+# Agent working directory: notes, HANDOFF and throwaway scripts (never shipped).
+.agent/

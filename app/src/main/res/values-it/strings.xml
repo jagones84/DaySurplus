@@ -8,7 +8,7 @@
 
     <!-- Counter screen -->
     <string name="total_surplus">Surplus Totale</string>
-    <string name="amount_euro">%1$.2f €</string>
+    <string name="amount_euro">%1$,.2f €</string>
     <string name="add_or_subtract_amount">Aggiungi o Sottrai Importo</string>
     <string name="description_label">Descrizione</string>
     <string name="income_category">Categoria Entrata</string>
@@ -82,22 +82,22 @@
     <string name="tf_weekly">Settimanale</string>
     <string name="tf_monthly">Mensile</string>
     <string name="tf_yearly">Annuale</string>
-    <string name="saving_ratio">Rapporto Risparmio (Periodo Selezionato): %1$.2f%%</string>
-    <string name="total_expenses">Uscite Totali: %1$.2f €</string>
-    <string name="total_income">Entrate Totali: %1$.2f €</string>
-    <string name="average_surplus">Surplus Medio: %1$.2f €</string>
-    <string name="surplus_std_dev">Dev. Std Surplus: %1$.2f</string>
-    <string name="top_expense_category">Categoria Uscite Top: %1$s (%2$.2f%%)</string>
+    <string name="saving_ratio">Rapporto Risparmio (Periodo Selezionato): %1$,.2f%%</string>
+    <string name="total_expenses">Uscite Totali: %1$,.2f €</string>
+    <string name="total_income">Entrate Totali: %1$,.2f €</string>
+    <string name="average_surplus">Surplus Medio: %1$,.2f €</string>
+    <string name="surplus_std_dev">Dev. Std Surplus: %1$,.2f</string>
+    <string name="top_expense_category">Categoria Uscite Top: %1$s (%2$,.2f%%)</string>
     <string name="active_expense_categories">Categorie Uscite Attive: %1$d</string>
     <string name="expense_categories">Categorie Uscite</string>
     <string name="income_categories">Categorie Entrate</string>
-    <string name="category_slice_line">%1$s: %2$.2f € | %3$.2f%% | %4$.2f €/mese</string>
+    <string name="category_slice_line">%1$s: %2$,.2f € | %3$,.2f%% | %4$,.2f €/mese</string>
     <string name="no_expense_data">Nessun dato uscite disponibile per il periodo selezionato.</string>
     <string name="no_income_data">Nessun dato entrate disponibile per il periodo selezionato.</string>
     <string name="analytics_period">Analisi (Periodo Selezionato)</string>
     <string name="top_expense_descriptions">Descrizioni Uscite Top</string>
     <string name="top_expense_days">Giorni Uscite Top</string>
-    <string name="metric_line">%1$s: %2$.2f €</string>
+    <string name="metric_line">%1$s: %2$,.2f €</string>
     <string name="no_expense_description_data">Nessun dato descrizioni uscite disponibile.</string>
     <string name="no_expense_day_data">Nessun dato giorni uscite disponibile.</string>
     <string name="chart_no_data">Nessun dato disponibile</string>
@@ -105,6 +105,9 @@
     <string name="pie_income">Entrate</string>
     <string name="pie_no_expense_categories">Nessuna categoria uscite disponibile</string>
     <string name="pie_no_income_categories">Nessuna categoria entrate disponibile</string>
+    <string name="chart_legend_surplus">Surplus</string>
+    <string name="chart_legend_expenses">Uscite</string>
+    <string name="chart_legend_income">Entrate</string>
 
     <!-- Settings screen -->
     <string name="settings_title">Impostazioni</string>
@@ -115,4 +118,15 @@
     <string name="retention_saved">Conservazione salvata</string>
     <string name="settings_section_data">Dati</string>
     <string name="settings_data_note">Usa la scheda Conto per esportare/importare backup (JSON) o esportare CSV.</string>
+
+    <!-- Aspetto -->
+    <string name="settings_section_appearance">Aspetto</string>
+    <string name="settings_appearance_hint">Scuro è il valore predefinito. Sistema segue l\'impostazione del dispositivo.</string>
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Chiaro</string>
+    <string name="theme_dark">Scuro</string>
+
+    <!-- Integrità dei dati -->
+    <string name="storage_unreadable_title">Alcuni dati salvati non sono leggibili</string>
+    <string name="storage_unreadable_body">Queste sezioni risultano vuote ma esistono ancora sul dispositivo: %1$s. Ripristina un backup prima di aggiungere nuovi movimenti.</string>
 </resources>

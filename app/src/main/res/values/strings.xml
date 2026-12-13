@@ -8,7 +8,7 @@
 
     <!-- Counter screen -->
     <string name="total_surplus">Total Surplus</string>
-    <string name="amount_euro">%1$.2f €</string>
+    <string name="amount_euro">%1$,.2f €</string>
     <string name="add_or_subtract_amount">Add or Subtract Amount</string>
     <string name="description_label">Description</string>
     <string name="income_category">Income Category</string>
@@ -82,22 +82,22 @@
     <string name="tf_weekly">Weekly</string>
     <string name="tf_monthly">Monthly</string>
     <string name="tf_yearly">Yearly</string>
-    <string name="saving_ratio">Saving Ratio (Selected Period): %1$.2f%%</string>
-    <string name="total_expenses">Total Expenses: %1$.2f €</string>
-    <string name="total_income">Total Income: %1$.2f €</string>
-    <string name="average_surplus">Average Surplus: %1$.2f €</string>
-    <string name="surplus_std_dev">Surplus Std Dev: %1$.2f</string>
-    <string name="top_expense_category">Top Expense Category: %1$s (%2$.2f%%)</string>
+    <string name="saving_ratio">Saving Ratio (Selected Period): %1$,.2f%%</string>
+    <string name="total_expenses">Total Expenses: %1$,.2f €</string>
+    <string name="total_income">Total Income: %1$,.2f €</string>
+    <string name="average_surplus">Average Surplus: %1$,.2f €</string>
+    <string name="surplus_std_dev">Surplus Std Dev: %1$,.2f</string>
+    <string name="top_expense_category">Top Expense Category: %1$s (%2$,.2f%%)</string>
     <string name="active_expense_categories">Active Expense Categories: %1$d</string>
     <string name="expense_categories">Expense Categories</string>
     <string name="income_categories">Income Categories</string>
-    <string name="category_slice_line">%1$s: %2$.2f € | %3$.2f%% | %4$.2f €/month</string>
+    <string name="category_slice_line">%1$s: %2$,.2f € | %3$,.2f%% | %4$,.2f €/month</string>
     <string name="no_expense_data">No expense data available for the selected period.</string>
     <string name="no_income_data">No income data available for the selected period.</string>
     <string name="analytics_period">Analytics (Selected Period)</string>
     <string name="top_expense_descriptions">Top Expense Descriptions</string>
     <string name="top_expense_days">Top Expense Days</string>
-    <string name="metric_line">%1$s: %2$.2f €</string>
+    <string name="metric_line">%1$s: %2$,.2f €</string>
     <string name="no_expense_description_data">No expense description data available.</string>
     <string name="no_expense_day_data">No expense day data available.</string>
     <string name="chart_no_data">No data available</string>
@@ -105,6 +105,9 @@
     <string name="pie_income">Income</string>
     <string name="pie_no_expense_categories">No expense categories available</string>
     <string name="pie_no_income_categories">No income categories available</string>
+    <string name="chart_legend_surplus">Surplus</string>
+    <string name="chart_legend_expenses">Expenses</string>
+    <string name="chart_legend_income">Income</string>
 
     <!-- Settings screen -->
     <string name="settings_title">Settings</string>
@@ -115,4 +118,15 @@
     <string name="retention_saved">Retention saved</string>
     <string name="settings_section_data">Data</string>
     <string name="settings_data_note">Use the Counter tab to export/import backups (JSON) or export CSV.</string>
+
+    <!-- Appearance -->
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_appearance_hint">Dark is the default. System follows your device setting.</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+
+    <!-- Storage integrity -->
+    <string name="storage_unreadable_title">Some stored data could not be read</string>
+    <string name="storage_unreadable_body">These sections are shown as empty but still exist on the device: %1$s. Restore a backup before adding new entries.</string>
 </resources>
