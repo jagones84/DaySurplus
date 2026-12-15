@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Startapp"
+rootProject.name = "DaySurp"
 include(":app")
